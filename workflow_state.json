@@ -1,0 +1,85 @@
+{
+  "workflow_name": "Enterprise Resource Intelligence Platform (ERIP)",
+  "created_at": "2026-02-06",
+  "agents": [
+    {
+      "agent_id": "698589f1f5dba64760ed7f54",
+      "name": "Resource Intelligence Coordinator",
+      "type": "Manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "698589a5e17e33c11eed19d9",
+        "698589b81caa4e686dd66e5e",
+        "698589c8094c8b2d4207dcf7",
+        "698589dbc613a65b3c41942e"
+      ]
+    },
+    {
+      "agent_id": "698589a5e17e33c11eed19d9",
+      "name": "Data Retrieval Agent",
+      "type": "Sub-Agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": ["googledrive"]
+    },
+    {
+      "agent_id": "698589b81caa4e686dd66e5e",
+      "name": "Database Query Agent",
+      "type": "Sub-Agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": []
+    },
+    {
+      "agent_id": "698589c8094c8b2d4207dcf7",
+      "name": "Analytics & Synthesis Agent",
+      "type": "Sub-Agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "tools": []
+    },
+    {
+      "agent_id": "698589dbc613a65b3c41942e",
+      "name": "Compliance Checker Agent",
+      "type": "Sub-Agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.1,
+      "top_p": 1,
+      "tools": []
+    },
+    {
+      "agent_id": "69858a08ab4bf65a66ad07eb",
+      "name": "Authorization Workflow Agent",
+      "type": "Independent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": ["slackbot", "microsoftteams", "gmail"]
+    },
+    {
+      "agent_id": "69858a2249f279d47448a5fe",
+      "name": "Proactive Monitoring Agent",
+      "type": "Independent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tools": []
+    }
+  ],
+  "total_agents": 7,
+  "manager_agents": 1,
+  "sub_agents": 4,
+  "independent_agents": 2
+}

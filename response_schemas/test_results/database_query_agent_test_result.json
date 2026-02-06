@@ -1,0 +1,65 @@
+{
+  "agent_name": "Database Query Agent",
+  "agent_id": "698589b81caa4e686dd66e5e",
+  "test_message": "Query employee productivity metrics for R&D department in Q3",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-06T06:31:03.087809",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "query_results": [
+        {
+          "employee_id": "E1023",
+          "employee_name": "Sarah Lee",
+          "projects_completed": 5,
+          "tasks_closed": 42,
+          "average_task_completion_time_days": 3.2,
+          "hours_logged": 384,
+          "performance_rating": 4.7
+        },
+        {
+          "employee_id": "E1056",
+          "employee_name": "Michael Grant",
+          "projects_completed": 4,
+          "tasks_closed": 37,
+          "average_task_completion_time_days": 3.8,
+          "hours_logged": 372,
+          "performance_rating": 4.5
+        },
+        {
+          "employee_id": "E1088",
+          "employee_name": "Priya Nair",
+          "projects_completed": 6,
+          "tasks_closed": 48,
+          "average_task_completion_time_days": 2.9,
+          "hours_logged": 396,
+          "performance_rating": 4.9
+        }
+      ],
+      "row_count": 3,
+      "data_sources": [
+        "employee_productivity",
+        "performance_reviews",
+        "time_tracking"
+      ],
+      "query_metadata": {
+        "department": "R&D",
+        "period": "Q3",
+        "metrics": [
+          "projects_completed",
+          "tasks_closed",
+          "average_task_completion_time_days",
+          "hours_logged",
+          "performance_rating"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "Database Query Agent",
+      "timestamp": "2024-07-01T21:33:44Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"query_results\": [\n      {\n        \"employee_id\": \"E1023\",\n        \"employee_name\": \"Sarah Lee\",\n        \"projects_completed\": 5,\n        \"tasks_closed\": 42,\n        \"average_task_completion_time_days\": 3.2,\n        \"hours_logged\": 384,\n        \"performance_rating\": 4.7\n      },\n      {\n        \"employee_id\": \"E1056\",\n        \"employee_name\": \"Michael Grant\",\n        \"projects_completed\": 4,\n        \"tasks_closed\": 37,\n        \"average_task_completion_time_days\": 3.8,\n        \"hours_logged\": 372,\n        \"performance_rating\": 4.5\n      },\n      {\n        \"employee_id\": \"E1088\",\n        \"employee_name\": \"Priya Nair\",\n        \"projects_completed\": 6,\n        \"tasks_closed\": 48,\n        \"average_task_completion_time_days\": 2.9,\n        \"hours_logged\": 396,\n        \"performance_rating\": 4.9\n      }\n    ],\n    \"row_count\": 3,\n    \"data_sources\": [\n      \"employee_productivity\",\n      \"performance_reviews\",\n      \"time_tracking\"\n    ],\n    \"query_metadata\": {\n      \"department\": \"R&D\",\n      \"period\": \"Q3\",\n      \"metrics\": [\n        \"projects_completed\",\n        \"tasks_closed\",\n        \"average_task_completion_time_days\",\n        \"hours_logged\",\n        \"performance_rating\"\n      ]\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Database Query Agent\",\n    \"timestamp\": \"2024-07-01T21:33:44Z\"\n  }\n}"
+}

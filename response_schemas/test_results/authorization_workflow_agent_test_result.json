@@ -1,0 +1,30 @@
+{
+  "agent_name": "Authorization Workflow Agent",
+  "agent_id": "69858a08ab4bf65a66ad07eb",
+  "test_message": "Send approval request for Finance Q3 Budget document to manager@company.com",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-06T06:31:33.387416",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "workflow_id": "",
+      "request_type": "Finance Q3 Budget document approval",
+      "approvers_notified": [],
+      "approval_status": "pending",
+      "notifications_sent": [],
+      "audit_log": {
+        "event": "Failed to send approval request via Gmail due to missing connected account.",
+        "approver": "manager@company.com",
+        "request_type": "Finance Q3 Budget document approval",
+        "timestamp": "2024-06-10T15:25:09Z"
+      }
+    },
+    "metadata": {
+      "agent_name": "Authorization Workflow Agent",
+      "timestamp": "2024-06-10T15:25:09Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"workflow_id\": \"\",\n    \"request_type\": \"Finance Q3 Budget document approval\",\n    \"approvers_notified\": [],\n    \"approval_status\": \"pending\",\n    \"notifications_sent\": [],\n    \"audit_log\": {\n      \"event\": \"Failed to send approval request via Gmail due to missing connected account.\",\n      \"approver\": \"manager@company.com\",\n      \"request_type\": \"Finance Q3 Budget document approval\",\n      \"timestamp\": \"2024-06-10T15:25:09Z\"\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Authorization Workflow Agent\",\n    \"timestamp\": \"2024-06-10T15:25:09Z\"\n  }\n}"
+}

@@ -1,0 +1,168 @@
+{
+  "agent_name": "Resource Intelligence Coordinator",
+  "agent_id": "698589f1f5dba64760ed7f54",
+  "agent_purpose": "Orchestrates sub-agents and aggregates results for complex queries",
+  "description": "Orchestrates sub-agents to fulfill complex resource queries, routes requests to appropriate specialists, and aggregates multi-source results into unified responses",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "query_summary": "string",
+      "sub_agents_engaged": [
+        "string"
+      ],
+      "aggregated_results": {
+        "productivity_insights": [
+          "string"
+        ],
+        "metrics": {
+          "projects_initiated": "number",
+          "projects_completed": "number",
+          "on-time_delivery_rate": "number",
+          "average_time_to_milestone_weeks": "number",
+          "innovation_index": "number",
+          "R&D_spend_vs_budget": "number",
+          "patents_filed": "number"
+        },
+        "trends": [
+          "string"
+        ],
+        "finance": {
+          "Q3_budget_allocated": "number",
+          "Q3_actual_spending": "number",
+          "cost_variance_vs_budget": "number",
+          "Q2_actual_spending": "number",
+          "Q1_actual_spending": "number",
+          "cost_comparison_vs_Q2": "number",
+          "cost_comparison_vs_Q1": "number"
+        },
+        "recommendations": [
+          "string"
+        ]
+      },
+      "final_answer": "string",
+      "sources": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "query_summary": "Aggregated Q3 report on R&D productivity with comprehensive financial comparison, including performance metrics, trends, and spending vs. budget analysis.",
+      "sub_agents_engaged": [
+        "Analytics & Synthesis Agent (R&D productivity report)",
+        "Database Query Agent (R&D finance comparison)"
+      ],
+      "aggregated_results": {
+        "productivity_insights": [
+          "Q3 R&D productivity increased by 8% compared to Q2, driven primarily by improved cross-functional collaboration.",
+          "80% of R&D projects reached key milestones on schedule, showing strong project management performance.",
+          "Resource allocation shifted towards high-potential projects, accounting for 60% of overall R&D output."
+        ],
+        "metrics": {
+          "projects_initiated": 25,
+          "projects_completed": 18,
+          "on-time_delivery_rate": 0.8,
+          "average_time_to_milestone_weeks": 6.2,
+          "innovation_index": 7.8,
+          "R&D_spend_vs_budget": 0.95,
+          "patents_filed": 9
+        },
+        "trends": [
+          "Milestone delivery times improved consistently over three quarters.",
+          "Disruptive innovation projects increased from 30% to 45% of portfolio.",
+          "Automation and analytics integration drove notable efficiency gains."
+        ],
+        "finance": {
+          "Q3_budget_allocated": 5000000,
+          "Q3_actual_spending": 4720000,
+          "cost_variance_vs_budget": -280000,
+          "Q2_actual_spending": 4880000,
+          "Q1_actual_spending": 4650000,
+          "cost_comparison_vs_Q2": -160000,
+          "cost_comparison_vs_Q1": 70000
+        },
+        "recommendations": [
+          "Continue focusing on disruptive projects for maximum value.",
+          "Amplify automation and data analytics for further productivity gains.",
+          "Maintain best practices in project management.",
+          "Reevaluate resources for low-performing categories."
+        ]
+      },
+      "final_answer": "The Q3 R&D productivity report shows a strong 8% increase in productivity compared to Q2, with 80% of projects meeting milestones on time, and a strategic emphasis on high-potential and disruptive innovation work. Financially, R&D spent $4.72M in Q3, which was $280K under the allocated $5M budget, and $160K less than Q2 spending. Continued investment in automation, analytics, and disruptive projects is recommended.",
+      "sources": [
+        "Analytics & Synthesis Agent Q3 R&D Report, 2024-06-17",
+        "Database Query Agent ERP_Financials.RD_Expenditure, Budget_Allocations, Quarterly_Reports, 2024-07-10",
+        "Artifact: Q3 R&D Productivity and Finance Comparison Report"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Resource Intelligence Coordinator",
+      "timestamp": "2024-07-10T13:31:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T06:30:43.619855",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "query_summary": "Aggregated Q3 report on R&D productivity with comprehensive financial comparison, including performance metrics, trends, and spending vs. budget analysis.",
+      "sub_agents_engaged": [
+        "Analytics & Synthesis Agent (R&D productivity report)",
+        "Database Query Agent (R&D finance comparison)"
+      ],
+      "aggregated_results": {
+        "productivity_insights": [
+          "Q3 R&D productivity increased by 8% compared to Q2, driven primarily by improved cross-functional collaboration.",
+          "80% of R&D projects reached key milestones on schedule, showing strong project management performance.",
+          "Resource allocation shifted towards high-potential projects, accounting for 60% of overall R&D output."
+        ],
+        "metrics": {
+          "projects_initiated": 25,
+          "projects_completed": 18,
+          "on-time_delivery_rate": 0.8,
+          "average_time_to_milestone_weeks": 6.2,
+          "innovation_index": 7.8,
+          "R&D_spend_vs_budget": 0.95,
+          "patents_filed": 9
+        },
+        "trends": [
+          "Milestone delivery times improved consistently over three quarters.",
+          "Disruptive innovation projects increased from 30% to 45% of portfolio.",
+          "Automation and analytics integration drove notable efficiency gains."
+        ],
+        "finance": {
+          "Q3_budget_allocated": 5000000,
+          "Q3_actual_spending": 4720000,
+          "cost_variance_vs_budget": -280000,
+          "Q2_actual_spending": 4880000,
+          "Q1_actual_spending": 4650000,
+          "cost_comparison_vs_Q2": -160000,
+          "cost_comparison_vs_Q1": 70000
+        },
+        "recommendations": [
+          "Continue focusing on disruptive projects for maximum value.",
+          "Amplify automation and data analytics for further productivity gains.",
+          "Maintain best practices in project management.",
+          "Reevaluate resources for low-performing categories."
+        ]
+      },
+      "final_answer": "The Q3 R&D productivity report shows a strong 8% increase in productivity compared to Q2, with 80% of projects meeting milestones on time, and a strategic emphasis on high-potential and disruptive innovation work. Financially, R&D spent $4.72M in Q3, which was $280K under the allocated $5M budget, and $160K less than Q2 spending. Continued investment in automation, analytics, and disruptive projects is recommended.",
+      "sources": [
+        "Analytics & Synthesis Agent Q3 R&D Report, 2024-06-17",
+        "Database Query Agent ERP_Financials.RD_Expenditure, Budget_Allocations, Quarterly_Reports, 2024-07-10",
+        "Artifact: Q3 R&D Productivity and Finance Comparison Report"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Resource Intelligence Coordinator",
+      "timestamp": "2024-07-10T13:31:00Z"
+    }
+  },
+  "test_passed": true
+}

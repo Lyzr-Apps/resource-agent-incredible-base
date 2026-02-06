@@ -1,0 +1,124 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "resource_intelligence_coordinator",
+      "type": "Agent",
+      "label": "Resource Intelligence Coordinator",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "data_retrieval_agent",
+      "type": "Agent",
+      "label": "Data Retrieval Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "database_query_agent",
+      "type": "Agent",
+      "label": "Database Query Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "analytics_synthesis_agent",
+      "type": "Agent",
+      "label": "Analytics & Synthesis Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "compliance_checker_agent",
+      "type": "Agent",
+      "label": "Compliance Checker Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "auth_input_node",
+      "type": "Input",
+      "label": "Authorization Request Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "authorization_workflow_agent",
+      "type": "Agent",
+      "label": "Authorization Workflow Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "monitoring_input_node",
+      "type": "Input",
+      "label": "Monitoring Trigger Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "proactive_monitoring_agent",
+      "type": "Agent",
+      "label": "Proactive Monitoring Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Unified Response Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "resource_intelligence_coordinator"
+    },
+    {
+      "source": "resource_intelligence_coordinator",
+      "target": "data_retrieval_agent"
+    },
+    {
+      "source": "resource_intelligence_coordinator",
+      "target": "database_query_agent"
+    },
+    {
+      "source": "resource_intelligence_coordinator",
+      "target": "analytics_synthesis_agent"
+    },
+    {
+      "source": "resource_intelligence_coordinator",
+      "target": "compliance_checker_agent"
+    },
+    {
+      "source": "data_retrieval_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "database_query_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "analytics_synthesis_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "compliance_checker_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "auth_input_node",
+      "target": "authorization_workflow_agent"
+    },
+    {
+      "source": "authorization_workflow_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "monitoring_input_node",
+      "target": "proactive_monitoring_agent"
+    },
+    {
+      "source": "proactive_monitoring_agent",
+      "target": "output_node"
+    }
+  ]
+}

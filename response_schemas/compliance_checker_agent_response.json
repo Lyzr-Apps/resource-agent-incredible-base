@@ -1,0 +1,60 @@
+{
+  "agent_name": "Compliance Checker Agent",
+  "agent_id": "698589dbc613a65b3c41942e",
+  "agent_purpose": "Validates permissions and checks compliance requirements",
+  "description": "Validates user permissions, checks department-level access rights, and flags requests requiring higher authority approval",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "access_granted": "boolean",
+      "permission_level": "string",
+      "restrictions": [
+        "string"
+      ],
+      "approval_required": "boolean",
+      "compliance_notes": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "access_granted": false,
+      "permission_level": "Standard User",
+      "restrictions": [
+        "Finance Q3 reports are restricted to Finance department senior staff and executive roles.",
+        "User john.doe@company.com does not have a verified Finance department or executive-level role."
+      ],
+      "approval_required": true,
+      "compliance_notes": "Access to Finance Q3 reports requires explicit approval from the Finance department head or higher authority due to sensitivity of financial data."
+    },
+    "metadata": {
+      "agent_name": "Compliance Checker Agent",
+      "timestamp": "2024-07-07T10:51:30Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T06:31:29.977035",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "access_granted": false,
+      "permission_level": "Standard User",
+      "restrictions": [
+        "Finance Q3 reports are restricted to Finance department senior staff and executive roles.",
+        "User john.doe@company.com does not have a verified Finance department or executive-level role."
+      ],
+      "approval_required": true,
+      "compliance_notes": "Access to Finance Q3 reports requires explicit approval from the Finance department head or higher authority due to sensitivity of financial data."
+    },
+    "metadata": {
+      "agent_name": "Compliance Checker Agent",
+      "timestamp": "2024-07-07T10:51:30Z"
+    }
+  },
+  "test_passed": true
+}

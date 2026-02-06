@@ -1,0 +1,27 @@
+{
+  "agent_name": "Compliance Checker Agent",
+  "agent_id": "698589dbc613a65b3c41942e",
+  "test_message": "Check if user john.doe@company.com has access to Finance Q3 reports",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-06T06:31:29.976466",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "access_granted": false,
+      "permission_level": "Standard User",
+      "restrictions": [
+        "Finance Q3 reports are restricted to Finance department senior staff and executive roles.",
+        "User john.doe@company.com does not have a verified Finance department or executive-level role."
+      ],
+      "approval_required": true,
+      "compliance_notes": "Access to Finance Q3 reports requires explicit approval from the Finance department head or higher authority due to sensitivity of financial data."
+    },
+    "metadata": {
+      "agent_name": "Compliance Checker Agent",
+      "timestamp": "2024-07-07T10:51:30Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"access_granted\": false,\n    \"permission_level\": \"Standard User\",\n    \"restrictions\": [\n      \"Finance Q3 reports are restricted to Finance department senior staff and executive roles.\",\n      \"User john.doe@company.com does not have a verified Finance department or executive-level role.\"\n    ],\n    \"approval_required\": true,\n    \"compliance_notes\": \"Access to Finance Q3 reports requires explicit approval from the Finance department head or higher authority due to sensitivity of financial data.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Compliance Checker Agent\",\n    \"timestamp\": \"2024-07-07T10:51:30Z\"\n  }\n}"
+}

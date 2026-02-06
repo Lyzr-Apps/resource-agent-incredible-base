@@ -1,0 +1,74 @@
+{
+  "agent_name": "Authorization Workflow Agent",
+  "agent_id": "69858a08ab4bf65a66ad07eb",
+  "agent_purpose": "Manages approval workflows and sends notifications",
+  "description": "Manages approval workflows, sends real-time notifications to approvers via Slack/Teams/Email, processes approve/deny responses, and logs decisions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "workflow_id": "string",
+      "request_type": "string",
+      "approvers_notified": [
+        "any"
+      ],
+      "approval_status": "string",
+      "notifications_sent": [
+        "any"
+      ],
+      "audit_log": {
+        "event": "string",
+        "approver": "string",
+        "request_type": "string",
+        "timestamp": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "workflow_id": "",
+      "request_type": "Finance Q3 Budget document approval",
+      "approvers_notified": [],
+      "approval_status": "pending",
+      "notifications_sent": [],
+      "audit_log": {
+        "event": "Failed to send approval request via Gmail due to missing connected account.",
+        "approver": "manager@company.com",
+        "request_type": "Finance Q3 Budget document approval",
+        "timestamp": "2024-06-10T15:25:09Z"
+      }
+    },
+    "metadata": {
+      "agent_name": "Authorization Workflow Agent",
+      "timestamp": "2024-06-10T15:25:09Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T06:31:33.388151",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "workflow_id": "",
+      "request_type": "Finance Q3 Budget document approval",
+      "approvers_notified": [],
+      "approval_status": "pending",
+      "notifications_sent": [],
+      "audit_log": {
+        "event": "Failed to send approval request via Gmail due to missing connected account.",
+        "approver": "manager@company.com",
+        "request_type": "Finance Q3 Budget document approval",
+        "timestamp": "2024-06-10T15:25:09Z"
+      }
+    },
+    "metadata": {
+      "agent_name": "Authorization Workflow Agent",
+      "timestamp": "2024-06-10T15:25:09Z"
+    }
+  },
+  "test_passed": true
+}

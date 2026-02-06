@@ -1,0 +1,59 @@
+{
+  "agent_name": "Data Retrieval Agent",
+  "agent_id": "698589a5e17e33c11eed19d9",
+  "agent_purpose": "Retrieves documents and files from cloud storage systems",
+  "description": "Fetches and indexes documents, files, and records from cloud storage and document management systems",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "files_retrieved": [
+        "any"
+      ],
+      "total_count": "number",
+      "sources": [
+        "any"
+      ],
+      "metadata": {
+        "error_message": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "files_retrieved": [],
+      "total_count": 0,
+      "sources": [],
+      "metadata": {
+        "error_message": "No connected account found for Google Drive. Please connect your Google Drive account to enable file search and retrieval."
+      }
+    },
+    "metadata": {
+      "agent_name": "Data Retrieval Agent",
+      "timestamp": "2024-06-11T21:40:41Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T06:30:53.895213",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "files_retrieved": [],
+      "total_count": 0,
+      "sources": [],
+      "metadata": {
+        "error_message": "No connected account found for Google Drive. Please connect your Google Drive account to enable file search and retrieval."
+      }
+    },
+    "metadata": {
+      "agent_name": "Data Retrieval Agent",
+      "timestamp": "2024-06-11T21:40:41Z"
+    }
+  },
+  "test_passed": true
+}

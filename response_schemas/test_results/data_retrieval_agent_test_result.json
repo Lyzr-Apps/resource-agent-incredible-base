@@ -1,0 +1,25 @@
+{
+  "agent_name": "Data Retrieval Agent",
+  "agent_id": "698589a5e17e33c11eed19d9",
+  "test_message": "Find all project documentation files from Q3 2024",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-06T06:30:53.894658",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "files_retrieved": [],
+      "total_count": 0,
+      "sources": [],
+      "metadata": {
+        "error_message": "No connected account found for Google Drive. Please connect your Google Drive account to enable file search and retrieval."
+      }
+    },
+    "metadata": {
+      "agent_name": "Data Retrieval Agent",
+      "timestamp": "2024-06-11T21:40:41Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"files_retrieved\": [],\n    \"total_count\": 0,\n    \"sources\": [],\n    \"metadata\": {\n      \"error_message\": \"No connected account found for Google Drive. Please connect your Google Drive account to enable file search and retrieval.\"\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Data Retrieval Agent\",\n    \"timestamp\": \"2024-06-11T21:40:41Z\"\n  }\n}"
+}
